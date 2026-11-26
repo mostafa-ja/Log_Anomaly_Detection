@@ -23,14 +23,7 @@
 ---
 
 > [!NOTE]
-> **Academic Attribution & Historical Context**:
-> This repository is a production-grade refactoring and modernization of the original thesis codebase:
-> - 🚀 **Production Repository**: [https://github.com/mostafa-ja/Log_Anomaly_Detection](https://github.com/mostafa-ja/Log_Anomaly_Detection)
-> - 🏛️ **Original Research Repository**: [https://github.com/mostafa-ja/Log-Based-_Anomaly_Detection](https://github.com/mostafa-ja/Log-Based-_Anomaly_Detection)
-> - **Author**: **Mostafa Jafari** (*Faculty of Electrical and Computer Engineering, Shahid Beheshti University, Tehran, Iran*)
-> - **MSc Research Thesis**: *"Deep Learning Based Log Anomaly Detection for Detecting Diverse Faults in Distributed Systems"*
->
-> 📖 Read the complete peer-reviewed academic report: [`REPORT.md`](file:///c:/Users/A/Desktop/Log-Based-_Anomaly_Detection-main/REPORT.md)
+> **About this project**: This project began as my first MSc thesis proposal topic at Shahid Beheshti University. It is not my MSc thesis: my MSc thesis was on adversarial attacks against Android malware detection (see [sigma-binary](https://github.com/mostafa-ja/sigma-binary)). I later handed most of this topic to F. Fooladi, an undergraduate student I mentored at the CloudSec Lab, who completed and defended it as a bachelor's thesis in 2024 with my close support. The original research codebase is at [Log-Based-_Anomaly_Detection](https://github.com/mostafa-ja/Log-Based-_Anomaly_Detection); this repository is a refactored implementation of the same line of work.
 
 ---
 
@@ -266,5 +259,5 @@ If you build upon this research or use this software, please cite the original a
 
 ## 📄 License
 
-This project is licensed under the terms of the [MIT License](file:///c:/Users/A/Desktop/Log-Based-_Anomaly_Detection-main/LICENSE).
+This project is licensed under the terms of the [MIT License](LICENSE).
 Copyright (c) 2023 Mostafa Jafari.
